@@ -206,7 +206,7 @@ function card(rec) {
   const name = (rec.nm + ' ' + rec.ls).trim() || '(بدون اسم)';
   const un = rec.un ? '<a href="https://t.me/' + encodeURIComponent(rec.un) + '" target="_blank" rel="noreferrer">@' + esc(rec.un) + '</a>' : '<span class="muted">—</span>';
   const ph = rec.phone ? '<a href="tel:+' + rec.phone + '">' + rec.phone + '</a>' : '<span class="muted">—</span>';
-  return '<div class="card"><div class="nm">' + esc(name) + '</div>' +
+  return '<div class="card"><div class="nm" dir="auto">' + esc(name) + '</div>' +
     '<div class="row"><span class="k">يوزر</span><span class="v">' + un + '</span></div>' +
     '<div class="row"><span class="k">رقم</span><span class="v">' + ph + '</span></div>' +
     '<div class="row"><span class="k">User_ID</span><span class="v">' + rec.uid + '</span></div>' +
